@@ -1,0 +1,22 @@
+﻿node.exe : PASS src/Classes.test.ts
+строка:1 знак:1
++ & "C:\Program Files\nodejs/node.exe" "C:\Program Files\nodejs/node_mo ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PASS src/Classes.test.ts:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  Классы
+    Counter
+      √ Вызов конструктора без параметров инициализирует счётчик 0 (4 ms)
+      √ Вызов конструктора с числом инициализирует счётчик этим числом
+      √ Вызов increment у класса со значением счётчика по умолчанию (1 ms)
+      √ Вызов decrement у класса со значением счётчика по умолчанию
+      √ Вызов increment у класса, инициализированного числом (1 ms)
+      √ Вызов decrement у класса, инициализированного числом
+      √ Смешанные вызовы increment и decrement (1 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       7 passed, 7 total
+Snapshots:   0 total
+Time:        2.378 s
+Ran all test suites.
